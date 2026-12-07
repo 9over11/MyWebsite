@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <!-- Zeichensatz: wichtig für Umlaute (ä, ö, ü, ß) -->
+  <meta charset="UTF-8">
+  <!-- Sorgt dafür, dass die Seite auf dem Smartphone richtig skaliert -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine erste Webseite</title>
+  <!-- Relativer Pfad: style.css liegt im selben Ordner wie index.html -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Willkommen auf meiner Webseite</h1>
+    <p id="begruessung">Schön, dass du da bist!</p>
+  </header>
+
+  <main>
+    <section class="karte">
+      <h2>Über mich</h2>
+      <p>Diese Seite wurde mit HTML, CSS und JavaScript erstellt und kostenlos über GitHub Pages veröffentlicht.</p>
+    </section>
+
+    <section class="karte">
+      <h2>Klick-Zähler</h2>
+      <p>Der Button wurde <strong id="zaehler">0</strong> Mal geklickt.</p>
+      <button id="klickButton">Klick mich!</button>
+    </section>
+
+    <section class="karte">
+      <h2>Farbmodus</h2>
+      <p>Wechsle zwischen hellem und dunklem Design.</p>
+      <button id="modusButton">Dunkelmodus an</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="jahr"></span> Meine Webseite</p>
+  </footer>
+
+  <!-- JavaScript am Ende laden, damit alle HTML-Elemente schon existieren -->
+  <script src="script.js"></script>
+</body>
+</html>
