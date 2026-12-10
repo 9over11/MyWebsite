@@ -5,7 +5,7 @@ let gruss;
 if (stunde < 12) {
   gruss = "Guten Morgen!";
 } else if (stunde < 18) {
-  gruss = "Guten Tag!";
+  gruss = "Guten Tag!"; 
 } else {
   gruss = "Guten Abend!";
 }
