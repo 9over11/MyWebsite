@@ -35,3 +35,17 @@ modusButton.addEventListener("click", function () {
 
 // 4. Aktuelles Jahr im Footer
 document.getElementById("jahr").textContent = new Date().getFullYear();
+
+
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if (username === "admin" && password === "1234") {
+        document.getElementById("result").textContent = "Login successful!";
+    } else {
+        document.getElementById("result").textContent = "Invalid credentials!";
+    }
+});
