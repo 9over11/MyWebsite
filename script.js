@@ -9,7 +9,7 @@ if (stunde < 12) {
 } else {
   gruss = "Guten Abend!";
 }
-document.getElementById("begruessung").textContent = gruss + "Schön,Schön, Schön, dass du da bist.";
+document.getElementById("begruessung").textContent = gruss + "Schön, Schön, Schön, dass du da bist.";
 
 // 2. Klick-Zähler
 let anzahl = 0;
